@@ -1,0 +1,5 @@
+C:/Users/CFWAV/poop-manager/build/CMakeFiles/APIWorkbench.dir
+C:/Users/CFWAV/poop-manager/build/CMakeFiles/edit_cache.dir
+C:/Users/CFWAV/poop-manager/build/CMakeFiles/rebuild_cache.dir
+C:/Users/CFWAV/poop-manager/build/CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir
+C:/Users/CFWAV/poop-manager/build/CMakeFiles/APIWorkbench_autogen.dir

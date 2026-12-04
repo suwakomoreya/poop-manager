@@ -1,0 +1,8 @@
+# ninja log v7
+31	289	8179740639578547	APIWorkbench_autogen/timestamp	2cfe18c6f1d4237e
+31	289	8179740639578547	APIWorkbench_autogen/mocs_compilation.cpp	2cfe18c6f1d4237e
+31	289	8179740639578547	C:/Users/CFWAV/poop-manager/build/APIWorkbench_autogen/timestamp	2cfe18c6f1d4237e
+31	289	8179740639578547	C:/Users/CFWAV/poop-manager/build/APIWorkbench_autogen/mocs_compilation.cpp	2cfe18c6f1d4237e
+293	421	8179740640249744	CMakeFiles/APIWorkbench.dir/APIWorkbench_autogen/mocs_compilation.cpp.obj	3fca8a6870f4d0ff
+303	2205	8179740640354926	CMakeFiles/APIWorkbench.dir/src/main.cpp.obj	eff4c141282c82c5
+2208	2471	8179740659406230	APIWorkbench.exe	31155efde941b2b5
