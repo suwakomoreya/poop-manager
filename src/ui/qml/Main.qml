@@ -217,6 +217,141 @@ ApplicationWindow{
                     font.pixelSize: 14
                     font.bold: true
                 }
+                Item{
+                    Layout.fillWidth: true
+
+                }
+
+                Rectangle{
+                    radius:10
+                    color: "#123323"
+                    Layout.preferredWidth: 50
+                    Layout.preferredHeight: 20
+
+                    Text{
+                        anchors.centerIn:parent
+                        text: "200 OK" //response code
+                        color: accentColor
+                        font.pixelSize:10
+                    }
+                }
+            }
+        }
+        //response viewer
+        ColumnLayout{
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            Layout.leftMargin: 12
+            Layout.rightMargin: 12
+            spacing: 10
+            RowLayout{
+                Layout.fillWidth: true
+                spacing:14
+
+                Repeater {
+                    model: ["Body", "Headers", "Raw"]
+                    delegate: Item{
+                        Layout.preferredWidth: responseTabLabel.implicitWidth
+                        Layout.preferredHeight: 25
+                        Text{
+                            id: responseTabLabel
+                            anchors.centerIn: parent
+                            text: modelData
+                            color: selctedResponseTab === modelData ? textColor : mutedColor
+                            font.pixelSize: 11
+                            font.bold: selectedResponseTab === ModelData
+                        }
+
+                        MouseArea{
+                            anchors.fill: parent
+                            onClicked: selectedResponseTab = modelData
+                        }
+                    }
+                }
+            }
+
+            Text {
+                text: "JSON RESPONSE"
+                color: mutedColor
+                font.pixelSize: 10
+                Layout.leftMargin: 10
+            }
+            Rectangle{
+                Layout.fillWidth: true
+                Layout.fillHeight: true
+                Layout.margins: 10
+                radius: 10
+                color: "#202b38"
+                border.width: 1
+                border.color: borderColor
+
+                ColumnLayout{
+                    anchors.fill: parent
+                    anchors.margins : 16
+                    spacing: 12
+                    RowLayout{
+                        Layout.fillWidth: true
+                        Text{
+                            text: "</>"
+                            color: accentColor
+                            font.pixelSize:13
+                        }
+                        Text{
+                            text: "JSON"
+                            color: textColor
+                            font.pixelSize: 12
+                        }
+                        Item{
+                            Layout.fillWidth: true
+                        }
+                        Text{
+                            text: grow
+                            color: mutedColor
+                            font.pixelSize: 15
+                        }
+                        Text{
+                            text: "O"
+                            color: mutedColor
+                            font.pixelSize: 17
+
+                        }
+                    }
+                    TextArea{
+                        Layout.fillWidth: true
+                        Layout.fillHeight: true
+                        readOnly: true
+                        text: '{\n     "message": hello world, \n "success": true\n}'
+                        color: selectedTextColor
+                        font.family: "Consolas"
+                        font.pixelSize: 11
+                        wrapMode: TextEdit.NoWrap
+                        background: null
+                    }
+                }
+            }
+        }
+        //bottomstatusbar
+        Rectangle{
+            Layout.fillWidth: true
+            Layout.preferredHeight:34
+            color: "#0f1620"
+            RowLayout{
+                anchors.fill: parent
+                anchors.leftMargin: 12
+                anchors.rightMargin: 12
+                Text{
+                    text: "Status: 200"
+                    color: mutedColor
+                    font.pixelSize: 10
+                }
+                Item{
+                    Layout.fillWidth: true
+                }
+                Text{
+                    text: "Time: 42 ms"
+                    color: mutedColor
+                    font.pixelSize: 10
+                }
             }
         }
     }
