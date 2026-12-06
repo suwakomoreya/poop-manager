@@ -11,5 +11,6 @@ struct Response{
     std::vector<Header> headers;
     double responsetime = 0.0;
     std::string error;
+    bool success;
 };
 #endif

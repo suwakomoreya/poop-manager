@@ -1,7 +1,7 @@
 #ifndef APICLIENT_HPP
 #define APICLIENT_HPP
-#include "models/response.hpp"
-#include "models/request.hpp"
+#include "src/models/response.hpp"
+#include "src/models/request.hpp"
 class ApiClient{
     public:
     ApiClient();
@@ -9,6 +9,7 @@ class ApiClient{
     Response sendRequest(const Request& request);
 };
 #endif
+
 /*
 ApiClient client;
 Response response = client.sendRequest(request);
