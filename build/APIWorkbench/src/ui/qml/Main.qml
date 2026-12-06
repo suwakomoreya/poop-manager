@@ -35,7 +35,7 @@ ApplicationWindow{
                 anchors.fill: parent
                 anchors.margins:10
                 spacing: 8
-                
+                //select api request method
                 ComboBox {
                     id: methodSelector
                     Layout.preferredWidth:160
@@ -49,6 +49,173 @@ ApplicationWindow{
                         border.width:1
                         border.color: methodSelector.activeFocus ? accentcolor : borderColor
                     }
+
+                    contentItem: Text{
+                        text: methodSelctor.displayText
+                        color: textColor
+                        font.pixelSize: 12
+                        verticalAlignment: Text.AlignVCenter
+                        leftPadding: 9
+                    }
+
+                    indicator: Text{
+                        text: "v"
+                        color: mutedColor
+                        anchors.right: parent.right
+                        anchors.rightMargin: 10
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+
+                    delegate: ItemDelegate{
+                        width: methodSelector.width
+                        highlighted: methodSelector.highlightedIndex === index
+                        background: Rectangle{
+                            color: highlighted ? "#263445" : "#151d28"
+                        }
+                        contentItem: Text{
+                            text:modelData
+                            color:textColor
+                            font.pixelSize:12
+                            verticalAlignment: Text.AlignVCenter
+                        }
+                    }
+                }
+                //url 
+                TextField {
+                    id: urlfield
+                    Layout.fillWidth: true
+                    Layout.preferredHeight: 34
+                    placeholderText: ""
+                    color: textColor
+                    placeholderTextColor: mutedColor
+                    font.pixelSize: 12
+                    selectByMouse: true
+                    background: Rectangle{
+                        color: "#202b38"
+                        radius:7
+                        border.width: 1
+                        border.color: urlField.activeFocus ? accentColor : borderColor
+                    }
+                }
+                Button{
+                    text: "Send"
+                    Layout.preferredWidth: 62
+                    Layout.preferredHeight: 34
+
+                    background: Rectangle{
+                        radius:7
+                        color: parent.down ? "#65c995":
+                        parent.hovered ? "A1F0B8" : accentColor
+                    }
+                    contentItem: Text{
+                        text: "Send"
+                        color: "#102018"
+                        font.pixelSize: 12
+                        font.bold: true
+                        horizontalAlignment: Text.AlignHCenter
+                        verticalAlignment: text.AlignVCenter
+                    }
+                }
+            }
+        }
+
+        //requesteditor
+        Rectangle{
+            Layout.fillWidth: true
+            Layout.preferredHeight: 48
+            color: "#0b1017"
+            RowLayout{
+                anchors.fill: parent
+                anchors.leftMargin: 12
+                spacing:18
+                Repeater { // choose what to alter
+                    model: ["Params", "Headers", "Body"]
+                    delegate: Item{
+                        Layout.preferredWidth: tabLabel.implicitWidth + 4
+                        Layout.fillHeight: true
+                        Text {
+                            id: tabLabel
+                            anchors.centerIn: parent
+                            text: modelData
+                            color: selectedTab === modelData ? textColor : mutedColor
+                            font.pixelSize: 13
+                            font.bold: selectedTab === modelData
+                        }
+                        Rectangle {
+                            anchors.bottom: parent.bottom
+                            width: parent.width
+                            height:2
+                            color: selectedTab === modelData ? accentColor: "transparent"
+                        }
+                        MouseArea {
+                            anchors.fill: parent
+                            onClicked: selectedTab = modelData
+                        }
+                    }
+                }
+            }
+        }
+        //request content
+        ColumnLayout{
+            Layout.fillWidth: true
+            Layout.preferredHeight: 135
+            Layout.leftMargin: 12
+            Layout.rightMargin:12
+            spacing:10
+            Text{
+                text: "request configuration"
+                color: textColor
+                font.pixelSize: 14
+                font.bold: true
+                Rectangle{
+                    Layout.fillWidth: true
+                    Layout.preferredHeight:38
+                    color: panelColor
+                    radius:5
+
+                    RowLayout{
+                        anchors.fill: parent
+                        anchors.leftMargin:9
+                        anchors.rightMargin:9
+                        spacing: 8
+                        
+                        Text{
+                            text: "Key"
+                            color: mutedColor
+                            font.pixelSize: 11
+                            Layout.fillWidth: true
+                        }
+                        Text{
+                            text: "Value"
+                            color: mutedColor
+                            font.pixelSize: 11
+                            Layout.fillWidth: true
+                        }
+                    }
+                }
+            }
+            Rectangle{
+                Layout.fillWidth: true
+                height:1
+                color: borderColor
+            }
+            //response header
+            Rectangle{
+                Layout.fillWidth: true
+                Layout.preferredHeight:48
+                color: "#0b1017"
+                RowLayout{
+                    anchors.fill: parent
+                    anchors.leftMargin: 12
+                    anchors.rightMargin: 12
+
+                }
+
+                Text{
+                    text: "Response"
+                    color: textColor
+                    font.pixelSize: 14
+                    font.bold: true
                 }
             }
         }
