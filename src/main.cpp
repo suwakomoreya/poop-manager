@@ -1,10 +1,9 @@
-#include <QApplication>
-#include <QWidget>
-int main(int argc, char* argv[]){
-    QApplication app(argc,argv);
-    QWidget window;
-    window.setWindowTitle("api workbench");
-    window.resize(1000,700);
-    window.show();
+#include <QGuiApplication>
+#include <QQmlApplicationEngine>
+
+int main(int argc, char *argv[]){
+    QGuiApplication app(argc,argv);
+    QQmlApplicationEngine engine;
+    engine.loadFromModule("APIWorkbench", "Main");
     return app.exec();
 }

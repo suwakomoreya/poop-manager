@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/APIWorkbench">C:/Users/CFWAV/poop-manager/build/APIWorkbench</file>
+
+  </qresource>
+</RCC>

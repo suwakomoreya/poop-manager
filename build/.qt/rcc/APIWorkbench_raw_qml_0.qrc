@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/APIWorkbench/">
+    <file alias="src/ui/qml/Main.qml">C:/Users/CFWAV/poop-manager/src/ui/qml/Main.qml</file>
+  </qresource>
+</RCC>
+

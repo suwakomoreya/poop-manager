@@ -1,0 +1,7 @@
+module APIWorkbench
+export 1.0
+typeinfo APIWorkbench.qmltypes
+prefer :/APIWorkbench/
+Main 1.0 src/ui/qml/Main.qml
+depends QtQuick
+

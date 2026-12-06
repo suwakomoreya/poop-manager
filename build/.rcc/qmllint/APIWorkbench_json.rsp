@@ -1,0 +1,16 @@
+--bare
+-I
+C:/Users/CFWAV/poop-manager/build
+-I
+C:/Users/CFWAV/poop-manager/build/APIWorkbench
+-I
+C:/Users/CFWAV/poop-manager/build
+-I
+C:/msys64/ucrt64/share/qt6/qml
+--resource
+C:/Users/CFWAV/poop-manager/build/.qt/rcc/qmake_APIWorkbench.qrc
+--resource
+C:/Users/CFWAV/poop-manager/build/.qt/rcc/APIWorkbench_raw_qml_0.qrc
+C:/Users/CFWAV/poop-manager/src/ui/qml/Main.qml
+--json
+C:/Users/CFWAV/poop-manager/build/APIWorkbench_qmllint.json

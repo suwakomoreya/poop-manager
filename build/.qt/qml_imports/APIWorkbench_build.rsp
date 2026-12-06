@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/CFWAV/poop-manager
+-cmake-output
+-output-file
+C:/Users/CFWAV/poop-manager/build/.qt/qml_imports/APIWorkbench_build.cmake
+-importPath
+C:/Users/CFWAV/poop-manager/build
+-importPath
+C:/Users/CFWAV/poop-manager/build/APIWorkbench
+-importPath
+C:/msys64/ucrt64/share/qt6/qml
+-qrcFiles
+C:/Users/CFWAV/poop-manager/build/.qt/rcc/qmake_APIWorkbench.qrc
+C:/Users/CFWAV/poop-manager/build/.qt/rcc/APIWorkbench_raw_qml_0.qrc

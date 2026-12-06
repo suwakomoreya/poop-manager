@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/APIWorkbench">
+    <file alias="qmldir">C:/Users/CFWAV/poop-manager/build/APIWorkbench/qmldir</file>
+  </qresource>
+</RCC>
+

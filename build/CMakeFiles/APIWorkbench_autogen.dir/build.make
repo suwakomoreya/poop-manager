@@ -68,7 +68,6 @@ include CMakeFiles/APIWorkbench_autogen.dir/progress.make
 CMakeFiles/APIWorkbench_autogen: APIWorkbench_autogen/timestamp
 
 APIWorkbench_autogen/timestamp: C:/msys64/ucrt64/share/qt6/bin/moc.exe
-APIWorkbench_autogen/timestamp: C:/msys64/ucrt64/share/qt6/bin/uic.exe
 APIWorkbench_autogen/timestamp: CMakeFiles/APIWorkbench_autogen.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target APIWorkbench"
 	C:\msys64\ucrt64\bin\cmake.exe -E cmake_autogen C:/Users/CFWAV/poop-manager/build/CMakeFiles/APIWorkbench_autogen.dir/AutogenInfo.json Debug

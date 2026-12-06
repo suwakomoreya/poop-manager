@@ -129,6 +129,240 @@ APIWorkbench/fast:
 .PHONY : APIWorkbench/fast
 
 #=============================================================================
+# Target rules for targets named APIWorkbench_qmltyperegistration
+
+# Build rule for target.
+APIWorkbench_qmltyperegistration: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 APIWorkbench_qmltyperegistration
+.PHONY : APIWorkbench_qmltyperegistration
+
+# fast build rule for target.
+APIWorkbench_qmltyperegistration/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_qmltyperegistration.dir\build.make CMakeFiles/APIWorkbench_qmltyperegistration.dir/build
+.PHONY : APIWorkbench_qmltyperegistration/fast
+
+#=============================================================================
+# Target rules for targets named all_qmltyperegistrations
+
+# Build rule for target.
+all_qmltyperegistrations: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all_qmltyperegistrations
+.PHONY : all_qmltyperegistrations
+
+# fast build rule for target.
+all_qmltyperegistrations/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\all_qmltyperegistrations.dir\build.make CMakeFiles/all_qmltyperegistrations.dir/build
+.PHONY : all_qmltyperegistrations/fast
+
+#=============================================================================
+# Target rules for targets named APIWorkbench_qmllint
+
+# Build rule for target.
+APIWorkbench_qmllint: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 APIWorkbench_qmllint
+.PHONY : APIWorkbench_qmllint
+
+# fast build rule for target.
+APIWorkbench_qmllint/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_qmllint.dir\build.make CMakeFiles/APIWorkbench_qmllint.dir/build
+.PHONY : APIWorkbench_qmllint/fast
+
+#=============================================================================
+# Target rules for targets named APIWorkbench_qmllint_json
+
+# Build rule for target.
+APIWorkbench_qmllint_json: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 APIWorkbench_qmllint_json
+.PHONY : APIWorkbench_qmllint_json
+
+# fast build rule for target.
+APIWorkbench_qmllint_json/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_qmllint_json.dir\build.make CMakeFiles/APIWorkbench_qmllint_json.dir/build
+.PHONY : APIWorkbench_qmllint_json/fast
+
+#=============================================================================
+# Target rules for targets named APIWorkbench_qmllint_module
+
+# Build rule for target.
+APIWorkbench_qmllint_module: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 APIWorkbench_qmllint_module
+.PHONY : APIWorkbench_qmllint_module
+
+# fast build rule for target.
+APIWorkbench_qmllint_module/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_qmllint_module.dir\build.make CMakeFiles/APIWorkbench_qmllint_module.dir/build
+.PHONY : APIWorkbench_qmllint_module/fast
+
+#=============================================================================
+# Target rules for targets named all_qmllint
+
+# Build rule for target.
+all_qmllint: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all_qmllint
+.PHONY : all_qmllint
+
+# fast build rule for target.
+all_qmllint/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\all_qmllint.dir\build.make CMakeFiles/all_qmllint.dir/build
+.PHONY : all_qmllint/fast
+
+#=============================================================================
+# Target rules for targets named all_qmllint_json
+
+# Build rule for target.
+all_qmllint_json: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all_qmllint_json
+.PHONY : all_qmllint_json
+
+# fast build rule for target.
+all_qmllint_json/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\all_qmllint_json.dir\build.make CMakeFiles/all_qmllint_json.dir/build
+.PHONY : all_qmllint_json/fast
+
+#=============================================================================
+# Target rules for targets named all_qmllint_module
+
+# Build rule for target.
+all_qmllint_module: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all_qmllint_module
+.PHONY : all_qmllint_module
+
+# fast build rule for target.
+all_qmllint_module/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\all_qmllint_module.dir\build.make CMakeFiles/all_qmllint_module.dir/build
+.PHONY : all_qmllint_module/fast
+
+#=============================================================================
+# Target rules for targets named dump_qml_context_properties
+
+# Build rule for target.
+dump_qml_context_properties: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 dump_qml_context_properties
+.PHONY : dump_qml_context_properties
+
+# fast build rule for target.
+dump_qml_context_properties/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\dump_qml_context_properties.dir\build.make CMakeFiles/dump_qml_context_properties.dir/build
+.PHONY : dump_qml_context_properties/fast
+
+#=============================================================================
+# Target rules for targets named clean_qml_context_properties
+
+# Build rule for target.
+clean_qml_context_properties: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 clean_qml_context_properties
+.PHONY : clean_qml_context_properties
+
+# fast build rule for target.
+clean_qml_context_properties/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\clean_qml_context_properties.dir\build.make CMakeFiles/clean_qml_context_properties.dir/build
+.PHONY : clean_qml_context_properties/fast
+
+#=============================================================================
+# Target rules for targets named APIWorkbench_qmlpreview
+
+# Build rule for target.
+APIWorkbench_qmlpreview: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 APIWorkbench_qmlpreview
+.PHONY : APIWorkbench_qmlpreview
+
+# fast build rule for target.
+APIWorkbench_qmlpreview/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_qmlpreview.dir\build.make CMakeFiles/APIWorkbench_qmlpreview.dir/build
+.PHONY : APIWorkbench_qmlpreview/fast
+
+#=============================================================================
+# Target rules for targets named APIWorkbench_copy_qml
+
+# Build rule for target.
+APIWorkbench_copy_qml: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 APIWorkbench_copy_qml
+.PHONY : APIWorkbench_copy_qml
+
+# fast build rule for target.
+APIWorkbench_copy_qml/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_copy_qml.dir\build.make CMakeFiles/APIWorkbench_copy_qml.dir/build
+.PHONY : APIWorkbench_copy_qml/fast
+
+#=============================================================================
+# Target rules for targets named APIWorkbench_copy_res
+
+# Build rule for target.
+APIWorkbench_copy_res: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 APIWorkbench_copy_res
+.PHONY : APIWorkbench_copy_res
+
+# fast build rule for target.
+APIWorkbench_copy_res/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_copy_res.dir\build.make CMakeFiles/APIWorkbench_copy_res.dir/build
+.PHONY : APIWorkbench_copy_res/fast
+
+#=============================================================================
+# Target rules for targets named generate_qmlls_build_ini_file
+
+# Build rule for target.
+generate_qmlls_build_ini_file: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 generate_qmlls_build_ini_file
+.PHONY : generate_qmlls_build_ini_file
+
+# fast build rule for target.
+generate_qmlls_build_ini_file/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\generate_qmlls_build_ini_file.dir\build.make CMakeFiles/generate_qmlls_build_ini_file.dir/build
+.PHONY : generate_qmlls_build_ini_file/fast
+
+#=============================================================================
+# Target rules for targets named generate_finalqtconf_APIWorkbench
+
+# Build rule for target.
+generate_finalqtconf_APIWorkbench: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 generate_finalqtconf_APIWorkbench
+.PHONY : generate_finalqtconf_APIWorkbench
+
+# fast build rule for target.
+generate_finalqtconf_APIWorkbench/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\generate_finalqtconf_APIWorkbench.dir\build.make CMakeFiles/generate_finalqtconf_APIWorkbench.dir/build
+.PHONY : generate_finalqtconf_APIWorkbench/fast
+
+#=============================================================================
+# Target rules for targets named module_APIWorkbench_aotstats_target
+
+# Build rule for target.
+module_APIWorkbench_aotstats_target: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 module_APIWorkbench_aotstats_target
+.PHONY : module_APIWorkbench_aotstats_target
+
+# fast build rule for target.
+module_APIWorkbench_aotstats_target/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\module_APIWorkbench_aotstats_target.dir\build.make CMakeFiles/module_APIWorkbench_aotstats_target.dir/build
+.PHONY : module_APIWorkbench_aotstats_target/fast
+
+#=============================================================================
+# Target rules for targets named all_aotstats
+
+# Build rule for target.
+all_aotstats: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all_aotstats
+.PHONY : all_aotstats
+
+# fast build rule for target.
+all_aotstats/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\all_aotstats.dir\build.make CMakeFiles/all_aotstats.dir/build
+.PHONY : all_aotstats/fast
+
+#=============================================================================
+# Target rules for targets named APIWorkbench_qmlimportscan
+
+# Build rule for target.
+APIWorkbench_qmlimportscan: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 APIWorkbench_qmlimportscan
+.PHONY : APIWorkbench_qmlimportscan
+
+# fast build rule for target.
+APIWorkbench_qmlimportscan/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_qmlimportscan.dir\build.make CMakeFiles/APIWorkbench_qmlimportscan.dir/build
+.PHONY : APIWorkbench_qmlimportscan/fast
+
+#=============================================================================
 # Target rules for targets named APIWorkbench_autogen_timestamp_deps
 
 # Build rule for target.
@@ -186,6 +420,126 @@ APIWorkbench_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/APIWorkbench_autogen/mocs_compilation.cpp.s
 .PHONY : APIWorkbench_autogen/mocs_compilation.cpp.s
 
+apiworkbench_qmltyperegistrations.obj: apiworkbench_qmltyperegistrations.cpp.obj
+.PHONY : apiworkbench_qmltyperegistrations.obj
+
+# target to build an object file
+apiworkbench_qmltyperegistrations.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.obj
+.PHONY : apiworkbench_qmltyperegistrations.cpp.obj
+
+apiworkbench_qmltyperegistrations.i: apiworkbench_qmltyperegistrations.cpp.i
+.PHONY : apiworkbench_qmltyperegistrations.i
+
+# target to preprocess a source file
+apiworkbench_qmltyperegistrations.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.i
+.PHONY : apiworkbench_qmltyperegistrations.cpp.i
+
+apiworkbench_qmltyperegistrations.s: apiworkbench_qmltyperegistrations.cpp.s
+.PHONY : apiworkbench_qmltyperegistrations.s
+
+# target to generate assembly for a file
+apiworkbench_qmltyperegistrations.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.s
+.PHONY : apiworkbench_qmltyperegistrations.cpp.s
+
+build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.obj: build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj
+.PHONY : build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.obj
+
+# target to build an object file
+build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj
+.PHONY : build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj
+
+build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.i: build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.i
+.PHONY : build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.i
+
+# target to preprocess a source file
+build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.i
+.PHONY : build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.i
+
+build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.s: build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.s
+.PHONY : build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.s
+
+# target to generate assembly for a file
+build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.s
+.PHONY : build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.s
+
+build/.qt/rcc/qrc_qmake_APIWorkbench.obj: build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj
+.PHONY : build/.qt/rcc/qrc_qmake_APIWorkbench.obj
+
+# target to build an object file
+build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj
+.PHONY : build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj
+
+build/.qt/rcc/qrc_qmake_APIWorkbench.i: build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.i
+.PHONY : build/.qt/rcc/qrc_qmake_APIWorkbench.i
+
+# target to preprocess a source file
+build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.i
+.PHONY : build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.i
+
+build/.qt/rcc/qrc_qmake_APIWorkbench.s: build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.s
+.PHONY : build/.qt/rcc/qrc_qmake_APIWorkbench.s
+
+# target to generate assembly for a file
+build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.s
+.PHONY : build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.s
+
+build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.obj: build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj
+.PHONY : build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.obj
+
+# target to build an object file
+build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj
+.PHONY : build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj
+
+build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.i: build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.i
+.PHONY : build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.i
+
+# target to preprocess a source file
+build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.i
+.PHONY : build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.i
+
+build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.s: build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.s
+.PHONY : build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.s
+
+# target to generate assembly for a file
+build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.s
+.PHONY : build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.s
+
+build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.obj: build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.obj
+.PHONY : build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.obj
+
+# target to build an object file
+build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.obj
+.PHONY : build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.obj
+
+build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.i: build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.i
+
+# target to preprocess a source file
+build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.i
+
+build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.s: build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.s
+
+# target to generate assembly for a file
+build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.s
+
 src/main.obj: src/main.cpp.obj
 .PHONY : src/main.obj
 
@@ -220,10 +574,43 @@ help:
 	@echo ... rebuild_cache
 	@echo ... APIWorkbench_autogen
 	@echo ... APIWorkbench_autogen_timestamp_deps
+	@echo ... APIWorkbench_copy_qml
+	@echo ... APIWorkbench_copy_res
+	@echo ... APIWorkbench_qmlimportscan
+	@echo ... APIWorkbench_qmllint
+	@echo ... APIWorkbench_qmllint_json
+	@echo ... APIWorkbench_qmllint_module
+	@echo ... APIWorkbench_qmlpreview
+	@echo ... APIWorkbench_qmltyperegistration
+	@echo ... all_aotstats
+	@echo ... all_qmllint
+	@echo ... all_qmllint_json
+	@echo ... all_qmllint_module
+	@echo ... all_qmltyperegistrations
+	@echo ... clean_qml_context_properties
+	@echo ... dump_qml_context_properties
+	@echo ... generate_finalqtconf_APIWorkbench
+	@echo ... generate_qmlls_build_ini_file
+	@echo ... module_APIWorkbench_aotstats_target
 	@echo ... APIWorkbench
 	@echo ... APIWorkbench_autogen/mocs_compilation.obj
 	@echo ... APIWorkbench_autogen/mocs_compilation.i
 	@echo ... APIWorkbench_autogen/mocs_compilation.s
+	@echo ... apiworkbench_qmltyperegistrations.obj
+	@echo ... apiworkbench_qmltyperegistrations.i
+	@echo ... apiworkbench_qmltyperegistrations.s
+	@echo ... build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.obj
+	@echo ... build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.i
+	@echo ... build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.s
+	@echo ... build/.qt/rcc/qrc_qmake_APIWorkbench.obj
+	@echo ... build/.qt/rcc/qrc_qmake_APIWorkbench.i
+	@echo ... build/.qt/rcc/qrc_qmake_APIWorkbench.s
+	@echo ... build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.obj
+	@echo ... build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.i
+	@echo ... build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.s
+	@echo ... build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.obj
+	@echo ... build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.i
+	@echo ... build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.s
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s

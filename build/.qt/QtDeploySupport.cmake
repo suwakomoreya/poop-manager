@@ -63,6 +63,7 @@ set(__QT_DEPLOY_QT_DEBUG_POSTFIX "")
 set(__qt_deploy_support_files
     "C:/Users/CFWAV/poop-manager/build/.qt/QtDeployTargets.cmake"
     "C:/msys64/ucrt64/lib/cmake/Qt6Core/Qt6CoreDeploySupport.cmake"
+    "C:/msys64/ucrt64/lib/cmake/Qt6Qml/Qt6QmlDeploySupport.cmake"
 )
 foreach(__qt_deploy_support_file IN LISTS __qt_deploy_support_files)
     include("${__qt_deploy_support_file}")
