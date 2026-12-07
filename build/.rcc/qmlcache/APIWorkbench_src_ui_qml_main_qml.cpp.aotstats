@@ -282,55 +282,55 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 167,
+                            "line": 168,
                             "message": "Cannot access value for name textColor"
                         },
                         {
                             "codegenResult": 2,
                             "column": 28,
                             "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 173,
-                            "message": "Cannot access value for name panelColor"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 39,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 177,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 184,
-                            "message": "Cannot access value for name mutedColor"
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 190,
-                            "message": "Cannot access value for name mutedColor"
+                            "functionName": "bold",
+                            "line": 170,
+                            "message": "Cannot access value for name True"
                         },
                         {
                             "codegenResult": 2,
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 200,
-                            "message": "Cannot access value for name borderColor"
+                            "line": 176,
+                            "message": "Cannot access value for name panelColor"
                         },
                         {
                             "codegenResult": 0,
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 208,
+                            "line": 180,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 187,
+                            "message": "Cannot access value for name mutedColor"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 193,
+                            "message": "Cannot access value for name mutedColor"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 205,
                             "message": ""
                         },
                         {
@@ -338,23 +338,23 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 216,
+                            "line": 213,
                             "message": "Cannot access value for name textColor"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 32,
+                            "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 234,
+                            "line": 232,
                             "message": "Cannot access value for name accentColor"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 42,
+                            "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 232,
+                            "line": 230,
                             "message": ""
                         },
                         {
@@ -362,7 +362,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 252,
+                            "line": 249,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -370,7 +370,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "preferredWidth",
-                            "line": 254,
+                            "line": 251,
                             "message": ""
                         },
                         {
@@ -378,7 +378,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 259,
+                            "line": 256,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -386,7 +386,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 260,
+                            "line": 257,
                             "message": "Cannot access value for name selctedResponseTab"
                         },
                         {
@@ -394,7 +394,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 258,
+                            "line": 255,
                             "message": ""
                         },
                         {
@@ -402,7 +402,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "bold",
-                            "line": 262,
+                            "line": 259,
                             "message": "Cannot access value for name selectedResponseTab"
                         },
                         {
@@ -410,7 +410,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 267,
+                            "line": 264,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -418,7 +418,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 266,
+                            "line": 263,
                             "message": ""
                         },
                         {
@@ -426,7 +426,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 275,
+                            "line": 272,
                             "message": "Cannot access value for name mutedColor"
                         },
                         {
@@ -434,7 +434,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 286,
+                            "line": 283,
                             "message": "Cannot access value for name borderColor"
                         },
                         {
@@ -442,7 +442,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 289,
+                            "line": 286,
                             "message": ""
                         },
                         {
@@ -450,7 +450,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 296,
+                            "line": 293,
                             "message": "Cannot access value for name accentColor"
                         },
                         {
@@ -458,7 +458,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 301,
+                            "line": 298,
                             "message": "Cannot access value for name textColor"
                         },
                         {
@@ -466,7 +466,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 308,
+                            "line": 305,
                             "message": "Cannot access value for name grow"
                         },
                         {
@@ -474,7 +474,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 309,
+                            "line": 306,
                             "message": "Cannot access value for name mutedColor"
                         },
                         {
@@ -482,7 +482,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 314,
+                            "line": 311,
                             "message": "Cannot access value for name mutedColor"
                         },
                         {
@@ -490,7 +490,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 324,
+                            "line": 321,
                             "message": "Could not find property \"color\"."
                         },
                         {
@@ -498,7 +498,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "wrapMode",
-                            "line": 327,
+                            "line": 324,
                             "message": "Could not find property \"wrapMode\"."
                         },
                         {
@@ -506,7 +506,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 339,
+                            "line": 336,
                             "message": ""
                         },
                         {
@@ -514,7 +514,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 344,
+                            "line": 341,
                             "message": "Cannot access value for name mutedColor"
                         },
                         {
@@ -522,7 +522,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 352,
+                            "line": 349,
                             "message": "Cannot access value for name mutedColor"
                         }
                     ],

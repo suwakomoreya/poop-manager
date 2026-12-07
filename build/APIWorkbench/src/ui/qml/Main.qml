@@ -158,52 +158,49 @@ ApplicationWindow{
         //request content
         ColumnLayout{
             Layout.fillWidth: true
-            Layout.preferredHeight: 135
+            Layout.preferredHeight: 165
             Layout.leftMargin: 12
-            Layout.rightMargin:12
-            spacing:10
+            Layout.rightMargin: 12
+            spacing: 10
+
             Text{
                 text: "request configuration"
                 color: textColor
                 font.pixelSize: 14
-                font.bold: true
-                Rectangle{
-                    Layout.fillWidth: true
-                    Layout.preferredHeight:38
-                    color: panelColor
-                    radius:5
+                font.bold: True
+            }
+            
+            Rectangle{
+                Layout.fillWidth: true
+                Layout.preferredHeight: 38
+                color: panelColor
+                radius: 5
 
-                    RowLayout{
-                        anchors.fill: parent
-                        anchors.leftMargin:9
-                        anchors.rightMargin:9
-                        spacing: 8
-                        
-                        Text{
-                            text: "Key"
-                            color: mutedColor
-                            font.pixelSize: 11
-                            Layout.fillWidth: true
-                        }
-                        Text{
-                            text: "Value"
-                            color: mutedColor
-                            font.pixelSize: 11
-                            Layout.fillWidth: true
-                        }
+                RowLayout{
+                    anchors.fill: parent
+                    anchors.leftMargin: 9
+                    anchors.rightMargin: 9
+                    spacing: 8
+                    
+                    Text{
+                        text: "key"
+                        color: mutedColor
+                        font.pixelSize: 11
+                        Layout.fillWidth: true
+                    }
+                    Text{
+                        text: "value"
+                        color: mutedColor
+                        font.pixelSize: 11
+                        Layout.fillWidth: true
                     }
                 }
             }
             Rectangle{
                 Layout.fillWidth: true
-                height:1
-                color: borderColor
-            }
-            //response header
-            Rectangle{
-                Layout.fillWidth: true
-                Layout.preferredHeight:48
+                Layout.preferredHeight: 48
                 color: "#0b1017"
+
                 RowLayout{
                     anchors.fill: parent
                     anchors.leftMargin: 12
@@ -212,28 +209,28 @@ ApplicationWindow{
                 }
 
                 Text{
-                    text: "Response"
+                    text:"response"
                     color: textColor
                     font.pixelSize: 14
                     font.bold: true
+
                 }
+
                 Item{
-                    Layout.fillWidth: true
-
+                    Layout.fillWidth: true      
                 }
-
                 Rectangle{
-                    radius:10
+                    radius: 10
                     color: "#123323"
                     Layout.preferredWidth: 50
                     Layout.preferredHeight: 20
 
-                    Text{
-                        anchors.centerIn:parent
-                        text: "200 OK" //response code
-                        color: accentColor
-                        font.pixelSize:10
-                    }
+                }
+                Text{
+                    anchors.centerIn: parent
+                    text: "200 OK" // response coded
+                    color: accentColor
+                    font.pixelSize: 10
                 }
             }
         }
