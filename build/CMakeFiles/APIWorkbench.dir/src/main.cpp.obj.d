@@ -406,4 +406,38 @@ CMakeFiles/APIWorkbench.dir/src/main.cpp.obj: \
  C:/msys64/ucrt64/include/qt6/QtQml/qqmlregistration.h \
  C:/msys64/ucrt64/include/qt6/QtQmlIntegration/qqmlintegration.h \
  C:/msys64/ucrt64/include/qt6/QtQml/qqmlerror.h \
- C:/msys64/ucrt64/include/qt6/QtQml/qqmlabstracturlinterceptor.h
+ C:/msys64/ucrt64/include/qt6/QtQml/qqmlabstracturlinterceptor.h \
+ C:/msys64/ucrt64/include/qt6/QtQml/QQmlContext \
+ C:/msys64/ucrt64/include/qt6/QtQml/qqmlcontext.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/QtGlobal \
+ C:\Users\CFWAV\poop-manager\src\network/requestcontroller.hpp \
+ C:\Users\CFWAV\poop-manager\src\network/apiclient.hpp \
+ C:/Users/CFWAV/poop-manager/src/models/response.hpp \
+ C:/Users/CFWAV/poop-manager/src/models/request.hpp \
+ C:/Users/CFWAV/poop-manager/src/models/request.hpp \
+ C:/msys64/ucrt64/include/qt6/QtCore/QObject \
+ C:/msys64/ucrt64/include/qt6/QtCore/QFutureWatcher \
+ C:/msys64/ucrt64/include/qt6/QtCore/qfuturewatcher.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/qfuture.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/qfutureinterface.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/qmutex.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/qtsan_impl.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/qresultstore.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/qfuture_impl.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/qthreadpool.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/qthread.h \
+ C:/msys64/ucrt64/include/c++/16.2.0/future \
+ C:/msys64/ucrt64/include/c++/16.2.0/mutex \
+ C:/msys64/ucrt64/include/c++/16.2.0/bits/std_mutex.h \
+ C:/msys64/ucrt64/include/c++/16.2.0/bits/unique_lock.h \
+ C:/msys64/ucrt64/include/c++/16.2.0/condition_variable \
+ C:/msys64/ucrt64/include/c++/16.2.0/bits/atomic_futex.h \
+ C:/msys64/ucrt64/include/c++/16.2.0/bits/std_thread.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/qrunnable.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/qexception.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/qpromise.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/QString \
+ C:/msys64/ucrt64/include/qt6/QtCore/QVariantList \
+ C:/msys64/ucrt64/include/qt6/QtCore/qvariantlist.h \
+ C:/msys64/ucrt64/include/qt6/QtCore/QList \
+ C:/msys64/ucrt64/include/qt6/QtCore/QVariant

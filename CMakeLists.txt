@@ -31,5 +31,5 @@ qt_add_qml_module(APIWorkbench
 target_link_libraries(APIWorkbench PRIVATE
     Qt6::Quick
     Qt6::Concurrent
-    Curl::libcurl
+    CURL::libcurl
 )

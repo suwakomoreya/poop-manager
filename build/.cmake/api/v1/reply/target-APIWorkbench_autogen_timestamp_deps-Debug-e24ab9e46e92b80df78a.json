@@ -34,7 +34,7 @@
 			{
 				"command" : 1,
 				"file" : 1,
-				"line" : 1055,
+				"line" : 1049,
 				"parent" : 2
 			},
 			{
@@ -46,7 +46,7 @@
 			{
 				"command" : 1,
 				"file" : 1,
-				"line" : 1049,
+				"line" : 1055,
 				"parent" : 2
 			},
 			{
@@ -70,11 +70,11 @@
 		},
 		{
 			"backtrace" : 4,
-			"id" : "APIWorkbench_copy_res::@6890427a1f51a3e7e1df"
+			"id" : "APIWorkbench_copy_qml::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 6,
-			"id" : "APIWorkbench_copy_qml::@6890427a1f51a3e7e1df"
+			"id" : "APIWorkbench_copy_res::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 0,
@@ -108,7 +108,15 @@
 		},
 		{
 			"backtrace" : 0,
+			"id" : "Qt6::Concurrent::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 0,
 			"id" : "Qt6::Quick::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "CURL::libcurl_shared::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 0,

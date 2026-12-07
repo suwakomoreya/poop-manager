@@ -104,8 +104,8 @@ clean: CMakeFiles/APIWorkbench_autogen.dir/clean
 CMakeFiles/APIWorkbench.dir/all: CMakeFiles/generate_qmlls_build_ini_file.dir/all
 CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_copy_qml.dir/all
 CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_copy_res.dir/all
-CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_qmlimportscan.dir/all
 CMakeFiles/APIWorkbench.dir/all: CMakeFiles/generate_finalqtconf_APIWorkbench.dir/all
+CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_qmlimportscan.dir/all
 CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_autogen.dir/all
 CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/depend
@@ -126,8 +126,8 @@ APIWorkbench: CMakeFiles/APIWorkbench.dir/rule
 
 # codegen rule for target.
 CMakeFiles/APIWorkbench.dir/codegen: CMakeFiles/generate_qmlls_build_ini_file.dir/codegen
-CMakeFiles/APIWorkbench.dir/codegen: CMakeFiles/APIWorkbench_qmlimportscan.dir/codegen
 CMakeFiles/APIWorkbench.dir/codegen: CMakeFiles/generate_finalqtconf_APIWorkbench.dir/codegen
+CMakeFiles/APIWorkbench.dir/codegen: CMakeFiles/APIWorkbench_qmlimportscan.dir/codegen
 CMakeFiles/APIWorkbench.dir/codegen: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/codegen
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/codegen
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18 "Finished codegen for target APIWorkbench"
@@ -727,8 +727,8 @@ CMakeFiles/APIWorkbench_qmlimportscan.dir/clean:
 CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/generate_qmlls_build_ini_file.dir/all
 CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/APIWorkbench_copy_qml.dir/all
 CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/APIWorkbench_copy_res.dir/all
-CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/APIWorkbench_qmlimportscan.dir/all
 CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/generate_finalqtconf_APIWorkbench.dir/all
+CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/APIWorkbench_qmlimportscan.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_autogen_timestamp_deps.dir\build.make CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_autogen_timestamp_deps.dir\build.make CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num= "Built target APIWorkbench_autogen_timestamp_deps"

@@ -298,6 +298,7 @@ APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw
 APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/build.make
 APIWorkbench.exe: C:/msys64/ucrt64/lib/libQt6Quick.dll.a
 APIWorkbench.exe: C:/msys64/ucrt64/lib/libQt6Concurrent.dll.a
+APIWorkbench.exe: C:/msys64/ucrt64/lib/libcurl.dll.a
 APIWorkbench.exe: C:/msys64/ucrt64/lib/libQt6OpenGL.dll.a
 APIWorkbench.exe: C:/msys64/ucrt64/lib/libQt6Gui.dll.a
 APIWorkbench.exe: C:/msys64/ucrt64/lib/libQt6Qml.dll.a
