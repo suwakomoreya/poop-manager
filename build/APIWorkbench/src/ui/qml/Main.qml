@@ -522,10 +522,10 @@ ApplicationWindow {
 
                 Text {
                     text: requestController.errorMessage !== ""
-                          ? "Status: Error"
+                          ? "status: Error"
                           : requestController.statusCode > 0
-                            ? "Status: " + requestController.statusCode
-                            : requestController.loading ? "Status: Sending" : "Status: Ready"
+                            ? "status: " + requestController.statusCode
+                            : requestController.loading ? "status: Sending" : "status: Ready"
                     color: mutedColor
                     font.pixelSize: 10
                 }
