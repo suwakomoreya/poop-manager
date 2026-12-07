@@ -83,6 +83,7 @@ apiworkbench_qmltyperegistrations.cpp: C:/msys64/ucrt64/share/qt6/metatypes/qt6n
 apiworkbench_qmltyperegistrations.cpp: C:/msys64/ucrt64/share/qt6/metatypes/qt6quick_metatypes.json
 apiworkbench_qmltyperegistrations.cpp: C:/msys64/ucrt64/share/qt6/metatypes/qt6gui_metatypes.json
 apiworkbench_qmltyperegistrations.cpp: C:/msys64/ucrt64/share/qt6/metatypes/qt6opengl_metatypes.json
+apiworkbench_qmltyperegistrations.cpp: C:/msys64/ucrt64/share/qt6/metatypes/qt6concurrent_metatypes.json
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic QML type registration for target APIWorkbench"
 	call .qt\bin\qt_setup_tool_path.bat C:/msys64/ucrt64/share/qt6/bin/qmltyperegistrar.exe --generate-qmltypes=C:/Users/CFWAV/poop-manager/build/APIWorkbench/APIWorkbench.qmltypes --import-name=APIWorkbench --major-version=1 --minor-version=0 @C:/Users/CFWAV/poop-manager/build/qmltypes/APIWorkbench_foreign_types.txt -o C:/Users/CFWAV/poop-manager/build/apiworkbench_qmltyperegistrations.cpp C:/Users/CFWAV/poop-manager/build/meta_types/qt6apiworkbench_metatypes.json
 	C:\msys64\ucrt64\bin\cmake.exe -E make_directory C:/Users/CFWAV/poop-manager/build/.qt/qmltypes
@@ -165,11 +166,41 @@ CMakeFiles/APIWorkbench.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/APIWorkbench.dir/src/main.cpp.s"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\CFWAV\poop-manager\src\main.cpp -o CMakeFiles\APIWorkbench.dir\src\main.cpp.s
 
+CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.obj: CMakeFiles/APIWorkbench.dir/flags.make
+CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.obj: CMakeFiles/APIWorkbench.dir/includes_CXX.rsp
+CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.obj: C:/Users/CFWAV/poop-manager/src/network/apiclient.cpp
+CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.obj: CMakeFiles/APIWorkbench.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.obj -MF CMakeFiles\APIWorkbench.dir\src\network\apiclient.cpp.obj.d -o CMakeFiles\APIWorkbench.dir\src\network\apiclient.cpp.obj -c C:\Users\CFWAV\poop-manager\src\network\apiclient.cpp
+
+CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\CFWAV\poop-manager\src\network\apiclient.cpp > CMakeFiles\APIWorkbench.dir\src\network\apiclient.cpp.i
+
+CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\CFWAV\poop-manager\src\network\apiclient.cpp -o CMakeFiles\APIWorkbench.dir\src\network\apiclient.cpp.s
+
+CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.obj: CMakeFiles/APIWorkbench.dir/flags.make
+CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.obj: CMakeFiles/APIWorkbench.dir/includes_CXX.rsp
+CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.obj: C:/Users/CFWAV/poop-manager/src/network/requestcontroller.cpp
+CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.obj: CMakeFiles/APIWorkbench.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.obj -MF CMakeFiles\APIWorkbench.dir\src\network\requestcontroller.cpp.obj.d -o CMakeFiles\APIWorkbench.dir\src\network\requestcontroller.cpp.obj -c C:\Users\CFWAV\poop-manager\src\network\requestcontroller.cpp
+
+CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\CFWAV\poop-manager\src\network\requestcontroller.cpp > CMakeFiles\APIWorkbench.dir\src\network\requestcontroller.cpp.i
+
+CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\CFWAV\poop-manager\src\network\requestcontroller.cpp -o CMakeFiles\APIWorkbench.dir\src\network\requestcontroller.cpp.s
+
 CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.obj: CMakeFiles/APIWorkbench.dir/flags.make
 CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.obj: CMakeFiles/APIWorkbench.dir/includes_CXX.rsp
 CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.obj: apiworkbench_qmltyperegistrations.cpp
 CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.obj: CMakeFiles/APIWorkbench.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -Wa,-mbig-obj -MD -MT CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.obj -MF CMakeFiles\APIWorkbench.dir\apiworkbench_qmltyperegistrations.cpp.obj.d -o CMakeFiles\APIWorkbench.dir\apiworkbench_qmltyperegistrations.cpp.obj -c C:\Users\CFWAV\poop-manager\build\apiworkbench_qmltyperegistrations.cpp
 
 CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.i: cmake_force
@@ -184,7 +215,7 @@ CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj: CMakeF
 CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj: CMakeFiles/APIWorkbench.dir/includes_CXX.rsp
 CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj: .qt/rcc/qrc_qmake_APIWorkbench.cpp
 CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj: CMakeFiles/APIWorkbench.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj -MF CMakeFiles\APIWorkbench.dir\build\.qt\rcc\qrc_qmake_APIWorkbench.cpp.obj.d -o CMakeFiles\APIWorkbench.dir\build\.qt\rcc\qrc_qmake_APIWorkbench.cpp.obj -c C:\Users\CFWAV\poop-manager\build\.qt\rcc\qrc_qmake_APIWorkbench.cpp
 
 CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.i: cmake_force
@@ -199,7 +230,7 @@ CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp
 CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj: CMakeFiles/APIWorkbench.dir/includes_CXX.rsp
 CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj: .rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp
 CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj: CMakeFiles/APIWorkbench.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj -MF CMakeFiles\APIWorkbench.dir\build\.rcc\qmlcache\APIWorkbench_qmlcache_loader.cpp.obj.d -o CMakeFiles\APIWorkbench.dir\build\.rcc\qmlcache\APIWorkbench_qmlcache_loader.cpp.obj -c C:\Users\CFWAV\poop-manager\build\.rcc\qmlcache\APIWorkbench_qmlcache_loader.cpp
 
 CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.i: cmake_force
@@ -214,7 +245,7 @@ CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml
 CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.obj: CMakeFiles/APIWorkbench.dir/includes_CXX.rsp
 CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.obj: .rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp
 CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.obj: CMakeFiles/APIWorkbench.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.obj -MF CMakeFiles\APIWorkbench.dir\build\.rcc\qmlcache\APIWorkbench_src_ui_qml_Main_qml.cpp.obj.d -o CMakeFiles\APIWorkbench.dir\build\.rcc\qmlcache\APIWorkbench_src_ui_qml_Main_qml.cpp.obj -c C:\Users\CFWAV\poop-manager\build\.rcc\qmlcache\APIWorkbench_src_ui_qml_Main_qml.cpp
 
 CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.i: cmake_force
@@ -229,7 +260,7 @@ CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj: CM
 CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj: CMakeFiles/APIWorkbench.dir/includes_CXX.rsp
 CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj: .qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp
 CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj: CMakeFiles/APIWorkbench.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj -MF CMakeFiles\APIWorkbench.dir\build\.qt\rcc\qrc_APIWorkbench_raw_qml_0.cpp.obj.d -o CMakeFiles\APIWorkbench.dir\build\.qt\rcc\qrc_APIWorkbench_raw_qml_0.cpp.obj -c C:\Users\CFWAV\poop-manager\build\.qt\rcc\qrc_APIWorkbench_raw_qml_0.cpp
 
 CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.i: cmake_force
@@ -244,6 +275,8 @@ CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.s: cmak
 APIWorkbench_OBJECTS = \
 "CMakeFiles/APIWorkbench.dir/APIWorkbench_autogen/mocs_compilation.cpp.obj" \
 "CMakeFiles/APIWorkbench.dir/src/main.cpp.obj" \
+"CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.obj" \
+"CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.obj" \
 "CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.obj" \
 "CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj" \
 "CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj" \
@@ -255,6 +288,8 @@ APIWorkbench_EXTERNAL_OBJECTS =
 
 APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/APIWorkbench_autogen/mocs_compilation.cpp.obj
 APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/src/main.cpp.obj
+APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.obj
+APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.obj
 APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.obj
 APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj
 APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj
@@ -262,6 +297,7 @@ APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_s
 APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj
 APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/build.make
 APIWorkbench.exe: C:/msys64/ucrt64/lib/libQt6Quick.dll.a
+APIWorkbench.exe: C:/msys64/ucrt64/lib/libQt6Concurrent.dll.a
 APIWorkbench.exe: C:/msys64/ucrt64/lib/libQt6OpenGL.dll.a
 APIWorkbench.exe: C:/msys64/ucrt64/lib/libQt6Gui.dll.a
 APIWorkbench.exe: C:/msys64/ucrt64/lib/libQt6Qml.dll.a
@@ -271,7 +307,7 @@ APIWorkbench.exe: APIWorkbench.exe.manifest
 APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/linkLibs.rsp
 APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/objects1.rsp
 APIWorkbench.exe: CMakeFiles/APIWorkbench.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Linking CXX executable APIWorkbench.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Linking CXX executable APIWorkbench.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\APIWorkbench.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

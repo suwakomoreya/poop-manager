@@ -101,21 +101,21 @@ clean: CMakeFiles/APIWorkbench_autogen.dir/clean
 # Target rules for target CMakeFiles/APIWorkbench.dir
 
 # All Build rule for target.
-CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_copy_res.dir/all
-CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_copy_qml.dir/all
-CMakeFiles/APIWorkbench.dir/all: CMakeFiles/generate_finalqtconf_APIWorkbench.dir/all
 CMakeFiles/APIWorkbench.dir/all: CMakeFiles/generate_qmlls_build_ini_file.dir/all
-CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all
+CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_copy_qml.dir/all
+CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_copy_res.dir/all
 CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_qmlimportscan.dir/all
+CMakeFiles/APIWorkbench.dir/all: CMakeFiles/generate_finalqtconf_APIWorkbench.dir/all
 CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_autogen.dir/all
+CMakeFiles/APIWorkbench.dir/all: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 "Built target APIWorkbench"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18 "Built target APIWorkbench"
 .PHONY : CMakeFiles/APIWorkbench.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/APIWorkbench.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 25
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/APIWorkbench.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/APIWorkbench.dir/rule
@@ -125,12 +125,12 @@ APIWorkbench: CMakeFiles/APIWorkbench.dir/rule
 .PHONY : APIWorkbench
 
 # codegen rule for target.
-CMakeFiles/APIWorkbench.dir/codegen: CMakeFiles/generate_finalqtconf_APIWorkbench.dir/codegen
 CMakeFiles/APIWorkbench.dir/codegen: CMakeFiles/generate_qmlls_build_ini_file.dir/codegen
-CMakeFiles/APIWorkbench.dir/codegen: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/codegen
 CMakeFiles/APIWorkbench.dir/codegen: CMakeFiles/APIWorkbench_qmlimportscan.dir/codegen
+CMakeFiles/APIWorkbench.dir/codegen: CMakeFiles/generate_finalqtconf_APIWorkbench.dir/codegen
+CMakeFiles/APIWorkbench.dir/codegen: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/codegen
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 "Finished codegen for target APIWorkbench"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18 "Finished codegen for target APIWorkbench"
 .PHONY : CMakeFiles/APIWorkbench.dir/codegen
 
 # clean rule for target.
@@ -151,7 +151,7 @@ CMakeFiles/APIWorkbench_qmltyperegistration.dir/all: CMakeFiles/APIWorkbench_aut
 
 # Build rule for subdir invocation for target.
 CMakeFiles/APIWorkbench_qmltyperegistration.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 25
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/APIWorkbench_qmltyperegistration.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/APIWorkbench_qmltyperegistration.dir/rule
@@ -184,7 +184,7 @@ CMakeFiles/all_qmltyperegistrations.dir/all: CMakeFiles/APIWorkbench_qmltyperegi
 
 # Build rule for subdir invocation for target.
 CMakeFiles/all_qmltyperegistrations.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 25
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/all_qmltyperegistrations.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/all_qmltyperegistrations.dir/rule
@@ -216,7 +216,7 @@ CMakeFiles/APIWorkbench_qmllint.dir/all: CMakeFiles/all_qmltyperegistrations.dir
 
 # Build rule for subdir invocation for target.
 CMakeFiles/APIWorkbench_qmllint.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 25
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/APIWorkbench_qmllint.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/APIWorkbench_qmllint.dir/rule
@@ -248,7 +248,7 @@ CMakeFiles/APIWorkbench_qmllint_json.dir/all: CMakeFiles/all_qmltyperegistration
 
 # Build rule for subdir invocation for target.
 CMakeFiles/APIWorkbench_qmllint_json.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 25
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/APIWorkbench_qmllint_json.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/APIWorkbench_qmllint_json.dir/rule
@@ -280,7 +280,7 @@ CMakeFiles/APIWorkbench_qmllint_module.dir/all: CMakeFiles/all_qmltyperegistrati
 
 # Build rule for subdir invocation for target.
 CMakeFiles/APIWorkbench_qmllint_module.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 25
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/APIWorkbench_qmllint_module.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/APIWorkbench_qmllint_module.dir/rule
@@ -312,7 +312,7 @@ CMakeFiles/all_qmllint.dir/all: CMakeFiles/APIWorkbench_qmllint.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/all_qmllint.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 25
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/all_qmllint.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/all_qmllint.dir/rule
@@ -344,7 +344,7 @@ CMakeFiles/all_qmllint_json.dir/all: CMakeFiles/APIWorkbench_qmllint_json.dir/al
 
 # Build rule for subdir invocation for target.
 CMakeFiles/all_qmllint_json.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 25
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/all_qmllint_json.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/all_qmllint_json.dir/rule
@@ -376,7 +376,7 @@ CMakeFiles/all_qmllint_module.dir/all: CMakeFiles/APIWorkbench_qmllint_module.di
 
 # Build rule for subdir invocation for target.
 CMakeFiles/all_qmllint_module.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 25
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/all_qmllint_module.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/all_qmllint_module.dir/rule
@@ -403,7 +403,7 @@ CMakeFiles/all_qmllint_module.dir/clean:
 CMakeFiles/dump_qml_context_properties.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\dump_qml_context_properties.dir\build.make CMakeFiles/dump_qml_context_properties.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\dump_qml_context_properties.dir\build.make CMakeFiles/dump_qml_context_properties.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=23 "Built target dump_qml_context_properties"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=25 "Built target dump_qml_context_properties"
 .PHONY : CMakeFiles/dump_qml_context_properties.dir/all
 
 # Build rule for subdir invocation for target.
@@ -420,7 +420,7 @@ dump_qml_context_properties: CMakeFiles/dump_qml_context_properties.dir/rule
 # codegen rule for target.
 CMakeFiles/dump_qml_context_properties.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\dump_qml_context_properties.dir\build.make CMakeFiles/dump_qml_context_properties.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=23 "Finished codegen for target dump_qml_context_properties"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=25 "Finished codegen for target dump_qml_context_properties"
 .PHONY : CMakeFiles/dump_qml_context_properties.dir/codegen
 
 # clean rule for target.
@@ -435,7 +435,7 @@ CMakeFiles/dump_qml_context_properties.dir/clean:
 CMakeFiles/clean_qml_context_properties.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\clean_qml_context_properties.dir\build.make CMakeFiles/clean_qml_context_properties.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\clean_qml_context_properties.dir\build.make CMakeFiles/clean_qml_context_properties.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=22 "Built target clean_qml_context_properties"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=24 "Built target clean_qml_context_properties"
 .PHONY : CMakeFiles/clean_qml_context_properties.dir/all
 
 # Build rule for subdir invocation for target.
@@ -452,7 +452,7 @@ clean_qml_context_properties: CMakeFiles/clean_qml_context_properties.dir/rule
 # codegen rule for target.
 CMakeFiles/clean_qml_context_properties.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\clean_qml_context_properties.dir\build.make CMakeFiles/clean_qml_context_properties.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=22 "Finished codegen for target clean_qml_context_properties"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=24 "Finished codegen for target clean_qml_context_properties"
 .PHONY : CMakeFiles/clean_qml_context_properties.dir/codegen
 
 # clean rule for target.
@@ -472,7 +472,7 @@ CMakeFiles/APIWorkbench_qmlpreview.dir/all: CMakeFiles/APIWorkbench.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/APIWorkbench_qmlpreview.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 25
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/APIWorkbench_qmlpreview.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/APIWorkbench_qmlpreview.dir/rule
@@ -499,7 +499,7 @@ CMakeFiles/APIWorkbench_qmlpreview.dir/clean:
 CMakeFiles/APIWorkbench_copy_qml.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_copy_qml.dir\build.make CMakeFiles/APIWorkbench_copy_qml.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_copy_qml.dir\build.make CMakeFiles/APIWorkbench_copy_qml.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=18 "Built target APIWorkbench_copy_qml"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=20 "Built target APIWorkbench_copy_qml"
 .PHONY : CMakeFiles/APIWorkbench_copy_qml.dir/all
 
 # Build rule for subdir invocation for target.
@@ -516,7 +516,7 @@ APIWorkbench_copy_qml: CMakeFiles/APIWorkbench_copy_qml.dir/rule
 # codegen rule for target.
 CMakeFiles/APIWorkbench_copy_qml.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_copy_qml.dir\build.make CMakeFiles/APIWorkbench_copy_qml.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=18 "Finished codegen for target APIWorkbench_copy_qml"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=20 "Finished codegen for target APIWorkbench_copy_qml"
 .PHONY : CMakeFiles/APIWorkbench_copy_qml.dir/codegen
 
 # clean rule for target.
@@ -531,7 +531,7 @@ CMakeFiles/APIWorkbench_copy_qml.dir/clean:
 CMakeFiles/APIWorkbench_copy_res.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_copy_res.dir\build.make CMakeFiles/APIWorkbench_copy_res.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_copy_res.dir\build.make CMakeFiles/APIWorkbench_copy_res.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=19 "Built target APIWorkbench_copy_res"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=21 "Built target APIWorkbench_copy_res"
 .PHONY : CMakeFiles/APIWorkbench_copy_res.dir/all
 
 # Build rule for subdir invocation for target.
@@ -548,7 +548,7 @@ APIWorkbench_copy_res: CMakeFiles/APIWorkbench_copy_res.dir/rule
 # codegen rule for target.
 CMakeFiles/APIWorkbench_copy_res.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_copy_res.dir\build.make CMakeFiles/APIWorkbench_copy_res.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=19 "Finished codegen for target APIWorkbench_copy_res"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=21 "Finished codegen for target APIWorkbench_copy_res"
 .PHONY : CMakeFiles/APIWorkbench_copy_res.dir/codegen
 
 # clean rule for target.
@@ -563,7 +563,7 @@ CMakeFiles/APIWorkbench_copy_res.dir/clean:
 CMakeFiles/generate_qmlls_build_ini_file.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\generate_qmlls_build_ini_file.dir\build.make CMakeFiles/generate_qmlls_build_ini_file.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\generate_qmlls_build_ini_file.dir\build.make CMakeFiles/generate_qmlls_build_ini_file.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=26 "Built target generate_qmlls_build_ini_file"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=28 "Built target generate_qmlls_build_ini_file"
 .PHONY : CMakeFiles/generate_qmlls_build_ini_file.dir/all
 
 # Build rule for subdir invocation for target.
@@ -580,7 +580,7 @@ generate_qmlls_build_ini_file: CMakeFiles/generate_qmlls_build_ini_file.dir/rule
 # codegen rule for target.
 CMakeFiles/generate_qmlls_build_ini_file.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\generate_qmlls_build_ini_file.dir\build.make CMakeFiles/generate_qmlls_build_ini_file.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=26 "Finished codegen for target generate_qmlls_build_ini_file"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=28 "Finished codegen for target generate_qmlls_build_ini_file"
 .PHONY : CMakeFiles/generate_qmlls_build_ini_file.dir/codegen
 
 # clean rule for target.
@@ -595,7 +595,7 @@ CMakeFiles/generate_qmlls_build_ini_file.dir/clean:
 CMakeFiles/generate_finalqtconf_APIWorkbench.dir/all: CMakeFiles/APIWorkbench_qmlimportscan.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\generate_finalqtconf_APIWorkbench.dir\build.make CMakeFiles/generate_finalqtconf_APIWorkbench.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\generate_finalqtconf_APIWorkbench.dir\build.make CMakeFiles/generate_finalqtconf_APIWorkbench.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=24,25 "Built target generate_finalqtconf_APIWorkbench"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=26,27 "Built target generate_finalqtconf_APIWorkbench"
 .PHONY : CMakeFiles/generate_finalqtconf_APIWorkbench.dir/all
 
 # Build rule for subdir invocation for target.
@@ -612,7 +612,7 @@ generate_finalqtconf_APIWorkbench: CMakeFiles/generate_finalqtconf_APIWorkbench.
 # codegen rule for target.
 CMakeFiles/generate_finalqtconf_APIWorkbench.dir/codegen: CMakeFiles/APIWorkbench_qmlimportscan.dir/codegen
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\generate_finalqtconf_APIWorkbench.dir\build.make CMakeFiles/generate_finalqtconf_APIWorkbench.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=24,25 "Finished codegen for target generate_finalqtconf_APIWorkbench"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=26,27 "Finished codegen for target generate_finalqtconf_APIWorkbench"
 .PHONY : CMakeFiles/generate_finalqtconf_APIWorkbench.dir/codegen
 
 # clean rule for target.
@@ -628,12 +628,12 @@ CMakeFiles/module_APIWorkbench_aotstats_target.dir/all: CMakeFiles/APIWorkbench_
 CMakeFiles/module_APIWorkbench_aotstats_target.dir/all: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\module_APIWorkbench_aotstats_target.dir\build.make CMakeFiles/module_APIWorkbench_aotstats_target.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\module_APIWorkbench_aotstats_target.dir\build.make CMakeFiles/module_APIWorkbench_aotstats_target.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=27 "Built target module_APIWorkbench_aotstats_target"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=29 "Built target module_APIWorkbench_aotstats_target"
 .PHONY : CMakeFiles/module_APIWorkbench_aotstats_target.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/module_APIWorkbench_aotstats_target.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 24
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 26
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/module_APIWorkbench_aotstats_target.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/module_APIWorkbench_aotstats_target.dir/rule
@@ -646,7 +646,7 @@ module_APIWorkbench_aotstats_target: CMakeFiles/module_APIWorkbench_aotstats_tar
 CMakeFiles/module_APIWorkbench_aotstats_target.dir/codegen: CMakeFiles/APIWorkbench_qmltyperegistration.dir/codegen
 CMakeFiles/module_APIWorkbench_aotstats_target.dir/codegen: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/codegen
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\module_APIWorkbench_aotstats_target.dir\build.make CMakeFiles/module_APIWorkbench_aotstats_target.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=27 "Finished codegen for target module_APIWorkbench_aotstats_target"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=29 "Finished codegen for target module_APIWorkbench_aotstats_target"
 .PHONY : CMakeFiles/module_APIWorkbench_aotstats_target.dir/codegen
 
 # clean rule for target.
@@ -662,12 +662,12 @@ CMakeFiles/all_aotstats.dir/all: CMakeFiles/module_APIWorkbench_aotstats_target.
 CMakeFiles/all_aotstats.dir/all: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\all_aotstats.dir\build.make CMakeFiles/all_aotstats.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\all_aotstats.dir\build.make CMakeFiles/all_aotstats.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=21 "Built target all_aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=23 "Built target all_aotstats"
 .PHONY : CMakeFiles/all_aotstats.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/all_aotstats.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 25
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 27
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/all_aotstats.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\CFWAV\poop-manager\build\CMakeFiles 0
 .PHONY : CMakeFiles/all_aotstats.dir/rule
@@ -680,7 +680,7 @@ all_aotstats: CMakeFiles/all_aotstats.dir/rule
 CMakeFiles/all_aotstats.dir/codegen: CMakeFiles/module_APIWorkbench_aotstats_target.dir/codegen
 CMakeFiles/all_aotstats.dir/codegen: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/codegen
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\all_aotstats.dir\build.make CMakeFiles/all_aotstats.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=21 "Finished codegen for target all_aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=23 "Finished codegen for target all_aotstats"
 .PHONY : CMakeFiles/all_aotstats.dir/codegen
 
 # clean rule for target.
@@ -695,7 +695,7 @@ CMakeFiles/all_aotstats.dir/clean:
 CMakeFiles/APIWorkbench_qmlimportscan.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_qmlimportscan.dir\build.make CMakeFiles/APIWorkbench_qmlimportscan.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_qmlimportscan.dir\build.make CMakeFiles/APIWorkbench_qmlimportscan.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=20 "Built target APIWorkbench_qmlimportscan"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=22 "Built target APIWorkbench_qmlimportscan"
 .PHONY : CMakeFiles/APIWorkbench_qmlimportscan.dir/all
 
 # Build rule for subdir invocation for target.
@@ -712,7 +712,7 @@ APIWorkbench_qmlimportscan: CMakeFiles/APIWorkbench_qmlimportscan.dir/rule
 # codegen rule for target.
 CMakeFiles/APIWorkbench_qmlimportscan.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_qmlimportscan.dir\build.make CMakeFiles/APIWorkbench_qmlimportscan.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=20 "Finished codegen for target APIWorkbench_qmlimportscan"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=22 "Finished codegen for target APIWorkbench_qmlimportscan"
 .PHONY : CMakeFiles/APIWorkbench_qmlimportscan.dir/codegen
 
 # clean rule for target.
@@ -724,11 +724,11 @@ CMakeFiles/APIWorkbench_qmlimportscan.dir/clean:
 # Target rules for target CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir
 
 # All Build rule for target.
-CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/APIWorkbench_copy_res.dir/all
-CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/APIWorkbench_copy_qml.dir/all
-CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/generate_finalqtconf_APIWorkbench.dir/all
 CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/generate_qmlls_build_ini_file.dir/all
+CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/APIWorkbench_copy_qml.dir/all
+CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/APIWorkbench_copy_res.dir/all
 CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/APIWorkbench_qmlimportscan.dir/all
+CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all: CMakeFiles/generate_finalqtconf_APIWorkbench.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_autogen_timestamp_deps.dir\build.make CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_autogen_timestamp_deps.dir\build.make CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num= "Built target APIWorkbench_autogen_timestamp_deps"
@@ -763,7 +763,7 @@ CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/clean:
 CMakeFiles/APIWorkbench_autogen.dir/all: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_autogen.dir\build.make CMakeFiles/APIWorkbench_autogen.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_autogen.dir\build.make CMakeFiles/APIWorkbench_autogen.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=17 "Built target APIWorkbench_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=19 "Built target APIWorkbench_autogen"
 .PHONY : CMakeFiles/APIWorkbench_autogen.dir/all
 
 # Build rule for subdir invocation for target.
@@ -780,7 +780,7 @@ APIWorkbench_autogen: CMakeFiles/APIWorkbench_autogen.dir/rule
 # codegen rule for target.
 CMakeFiles/APIWorkbench_autogen.dir/codegen: CMakeFiles/APIWorkbench_autogen_timestamp_deps.dir/codegen
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench_autogen.dir\build.make CMakeFiles/APIWorkbench_autogen.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=17 "Finished codegen for target APIWorkbench_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\CFWAV\poop-manager\build\CMakeFiles --progress-num=19 "Finished codegen for target APIWorkbench_autogen"
 .PHONY : CMakeFiles/APIWorkbench_autogen.dir/codegen
 
 # clean rule for target.

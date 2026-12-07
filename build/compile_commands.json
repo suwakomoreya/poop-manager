@@ -1,43 +1,55 @@
 [
 {
   "directory": "C:/Users/CFWAV/poop-manager/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\APIWorkbench_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\APIWorkbench_autogen\\mocs_compilation.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\APIWorkbench_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\APIWorkbench_autogen\\mocs_compilation.cpp",
   "file": "C:/Users/CFWAV/poop-manager/build/APIWorkbench_autogen/mocs_compilation.cpp",
   "output": "CMakeFiles/APIWorkbench.dir/APIWorkbench_autogen/mocs_compilation.cpp.obj"
 },
 {
   "directory": "C:/Users/CFWAV/poop-manager/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\src\\main.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\src\\main.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\src\\main.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\src\\main.cpp",
   "file": "C:/Users/CFWAV/poop-manager/src/main.cpp",
   "output": "CMakeFiles/APIWorkbench.dir/src/main.cpp.obj"
 },
 {
   "directory": "C:/Users/CFWAV/poop-manager/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -Wa,-mbig-obj -o CMakeFiles\\APIWorkbench.dir\\apiworkbench_qmltyperegistrations.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\apiworkbench_qmltyperegistrations.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\src\\network\\apiclient.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\src\\network\\apiclient.cpp",
+  "file": "C:/Users/CFWAV/poop-manager/src/network/apiclient.cpp",
+  "output": "CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.obj"
+},
+{
+  "directory": "C:/Users/CFWAV/poop-manager/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\src\\network\\requestcontroller.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\src\\network\\requestcontroller.cpp",
+  "file": "C:/Users/CFWAV/poop-manager/src/network/requestcontroller.cpp",
+  "output": "CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.obj"
+},
+{
+  "directory": "C:/Users/CFWAV/poop-manager/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -Wa,-mbig-obj -o CMakeFiles\\APIWorkbench.dir\\apiworkbench_qmltyperegistrations.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\apiworkbench_qmltyperegistrations.cpp",
   "file": "C:/Users/CFWAV/poop-manager/build/apiworkbench_qmltyperegistrations.cpp",
   "output": "CMakeFiles/APIWorkbench.dir/apiworkbench_qmltyperegistrations.cpp.obj"
 },
 {
   "directory": "C:/Users/CFWAV/poop-manager/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\build\\.qt\\rcc\\qrc_qmake_APIWorkbench.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\.qt\\rcc\\qrc_qmake_APIWorkbench.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\build\\.qt\\rcc\\qrc_qmake_APIWorkbench.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\.qt\\rcc\\qrc_qmake_APIWorkbench.cpp",
   "file": "C:/Users/CFWAV/poop-manager/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp",
   "output": "CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_qmake_APIWorkbench.cpp.obj"
 },
 {
   "directory": "C:/Users/CFWAV/poop-manager/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\build\\.rcc\\qmlcache\\APIWorkbench_qmlcache_loader.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\.rcc\\qmlcache\\APIWorkbench_qmlcache_loader.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\build\\.rcc\\qmlcache\\APIWorkbench_qmlcache_loader.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\.rcc\\qmlcache\\APIWorkbench_qmlcache_loader.cpp",
   "file": "C:/Users/CFWAV/poop-manager/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp",
   "output": "CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_qmlcache_loader.cpp.obj"
 },
 {
   "directory": "C:/Users/CFWAV/poop-manager/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\build\\.rcc\\qmlcache\\APIWorkbench_src_ui_qml_Main_qml.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\.rcc\\qmlcache\\APIWorkbench_src_ui_qml_Main_qml.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\build\\.rcc\\qmlcache\\APIWorkbench_src_ui_qml_Main_qml.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\.rcc\\qmlcache\\APIWorkbench_src_ui_qml_Main_qml.cpp",
   "file": "C:/Users/CFWAV/poop-manager/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp",
   "output": "CMakeFiles/APIWorkbench.dir/build/.rcc/qmlcache/APIWorkbench_src_ui_qml_Main_qml.cpp.obj"
 },
 {
   "directory": "C:/Users/CFWAV/poop-manager/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\build\\.qt\\rcc\\qrc_APIWorkbench_raw_qml_0.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\.qt\\rcc\\qrc_APIWorkbench_raw_qml_0.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICK_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles\\APIWorkbench.dir\\includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\APIWorkbench.dir\\build\\.qt\\rcc\\qrc_APIWorkbench_raw_qml_0.cpp.obj -c C:\\Users\\CFWAV\\poop-manager\\build\\.qt\\rcc\\qrc_APIWorkbench_raw_qml_0.cpp",
   "file": "C:/Users/CFWAV/poop-manager/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp",
   "output": "CMakeFiles/APIWorkbench.dir/build/.qt/rcc/qrc_APIWorkbench_raw_qml_0.cpp.obj"
 }

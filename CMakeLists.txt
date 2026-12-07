@@ -6,12 +6,19 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-find_package(Qt6 REQUIRED COMPONENTS Quick)
+find_package(Qt6 REQUIRED COMPONENTS Quick Concurrent)
+find_package(CURL REQUIRED)
 
 qt_standard_project_setup()
 
 qt_add_executable(APIWorkbench
     src/main.cpp
+    src/network/apiclient.cpp
+    src/network/apiclient.hpp
+    src/network/requestcontroller.cpp
+    src/network/requestcontroller.hpp
+    src/models/request.hpp
+    src/models/response.hpp
 )
 
 qt_add_qml_module(APIWorkbench
@@ -23,4 +30,6 @@ qt_add_qml_module(APIWorkbench
 
 target_link_libraries(APIWorkbench PRIVATE
     Qt6::Quick
+    Qt6::Concurrent
+    Curl::libcurl
 )

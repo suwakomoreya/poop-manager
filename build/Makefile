@@ -564,6 +564,54 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/network/apiclient.obj: src/network/apiclient.cpp.obj
+.PHONY : src/network/apiclient.obj
+
+# target to build an object file
+src/network/apiclient.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.obj
+.PHONY : src/network/apiclient.cpp.obj
+
+src/network/apiclient.i: src/network/apiclient.cpp.i
+.PHONY : src/network/apiclient.i
+
+# target to preprocess a source file
+src/network/apiclient.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.i
+.PHONY : src/network/apiclient.cpp.i
+
+src/network/apiclient.s: src/network/apiclient.cpp.s
+.PHONY : src/network/apiclient.s
+
+# target to generate assembly for a file
+src/network/apiclient.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/src/network/apiclient.cpp.s
+.PHONY : src/network/apiclient.cpp.s
+
+src/network/requestcontroller.obj: src/network/requestcontroller.cpp.obj
+.PHONY : src/network/requestcontroller.obj
+
+# target to build an object file
+src/network/requestcontroller.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.obj
+.PHONY : src/network/requestcontroller.cpp.obj
+
+src/network/requestcontroller.i: src/network/requestcontroller.cpp.i
+.PHONY : src/network/requestcontroller.i
+
+# target to preprocess a source file
+src/network/requestcontroller.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.i
+.PHONY : src/network/requestcontroller.cpp.i
+
+src/network/requestcontroller.s: src/network/requestcontroller.cpp.s
+.PHONY : src/network/requestcontroller.s
+
+# target to generate assembly for a file
+src/network/requestcontroller.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\APIWorkbench.dir\build.make CMakeFiles/APIWorkbench.dir/src/network/requestcontroller.cpp.s
+.PHONY : src/network/requestcontroller.cpp.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -614,6 +662,12 @@ help:
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s
+	@echo ... src/network/apiclient.obj
+	@echo ... src/network/apiclient.i
+	@echo ... src/network/apiclient.s
+	@echo ... src/network/requestcontroller.obj
+	@echo ... src/network/requestcontroller.i
+	@echo ... src/network/requestcontroller.s
 .PHONY : help
 
 

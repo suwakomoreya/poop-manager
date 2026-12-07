@@ -1,7 +1,7 @@
 #ifndef APICLIENT_HPP
 #define APICLIENT_HPP
-#include "src/models/response.hpp"
-#include "src/models/request.hpp"
+#include "../models/response.hpp"
+#include "../models/request.hpp"
 class ApiClient{
     public:
     ApiClient();
