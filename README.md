@@ -1,6 +1,6 @@
 ﻿# poop-manager api manager
 A simple API tool that allows you to test APIS.
-#BUILD INSTRUCTIONS in build.md
+# BUILD INSTRUCTIONS in build.md
 Libcurl - QT6 - C++ 17.
 - Features
 . Five methods to choose from for sendng requests
